@@ -2,8 +2,6 @@
 
 PlayStation Emulator in JavaScript and WebAssembly.
 
-![alt screenshot](https://raw.githubusercontent.com/lrusso/PlayStation/main/PlayStation.png)
-
 ## Web:
 
 https://lrusso.github.io/PlayStation/PlayStation.htm
