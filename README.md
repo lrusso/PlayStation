@@ -2,7 +2,7 @@
 
 PlayStation Emulator in JavaScript and WebAssembly.
 
-## Web:
+## Website:
 
 https://lrusso.github.io/PlayStation/PlayStation.htm
 
